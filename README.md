@@ -25,7 +25,7 @@ Características principales
 Uso de la IA
 Utilize la IA más que nada para que me ayude de forma mas rapida para el diseño de la pagina con css (ya que no resultaba lo que queria) y le pedi ayuda para implementar con php ya que estaba algo perdido. Ya lo ultimo fue para que revise si esta funcionando correctamente todo.
 
-eviencia
+evidencia
 
 ![image-1](img/image-1.png)
 ![image-2](img/image-2.png)
