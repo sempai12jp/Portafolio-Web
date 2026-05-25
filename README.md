@@ -25,11 +25,13 @@ Características principales
 Uso de la IA
 Utilize la IA más que nada para que me ayude de forma mas rapida para el diseño de la pagina con css (ya que no resultaba lo que queria) y le pedi ayuda para implementar con php ya que estaba algo perdido. Ya lo ultimo fue para que revise si esta funcionando correctamente todo.
 
-## Galería de imágenes de ejemplo
+eviencia
 
 ![image-1](img/image-1.png)
 ![image-2](img/image-2.png)
 ![image-3](img/image-3.png)
 ![image-4](img/image-4.png)
 ![image](img/image.png)
+![image-5](img/Jean%20Pierre%20Mayer%20Silva.png)
 
+Jean Pierre Mayer Silva — 2026 el autor de este desastre informatico
